@@ -166,43 +166,46 @@ BRANDS = [
 ]
 catalog_items = []
 for b in BRANDS:
-pack_data = {
-"schema_version": 1,
-"id": b["id"],
-"name": b["name"],
-"version": "1.1.0",
-"category": b["category"],
-"protocols": b["protocols"],
-"requires_sgw": b["sgw"],
-"modules": b["modules"],
-"extended_pids": b["pids"],
-"manufacturer_dtcs": b["dtcs"]
-}
-raw_bytes = json.dumps(pack_data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
-gz_bytes = gzip.compress(raw_bytes, compresslevel=9)
-filename = f"{b['id']}_v1.json.gz"
-filepath = os.path.join("packs", filename)
-with open(filepath, "wb") as f:
-f.write(gz_bytes)
-sha256 = hashlib.sha256(gz_bytes).hexdigest()
-catalog_items.append({
-"id": b["id"],
-"name": b["name"],
-"category": b["category"],
-"region": b["region"],
-"version": "1.1.0",
-"size_bytes": len(gz_bytes),
-"dtc_count": len(b["dtcs"]),
-"module_count": len(b["modules"]),
-"sha256": sha256,
-"url": f"{BASE_URL}/{filename}"
-})
+    pack_data = {
+        "schema_version": 1,
+        "id": b["id"],
+        "name": b["name"],
+        "version": "1.1.0",
+        "category": b["category"],
+        "protocols": b["protocols"],
+        "requires_sgw": b["sgw"],
+        "modules": b["modules"],
+        "extended_pids": b["pids"],
+        "manufacturer_dtcs": b["dtcs"]
+    }
+    raw_bytes = json.dumps(pack_data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    gz_bytes = gzip.compress(raw_bytes, compresslevel=9)
+    filename = f"{b['id']}_v1.json.gz"
+    filepath = os.path.join("packs", filename)
+    with open(filepath, "wb") as f:
+        f.write(gz_bytes)
+    sha256 = hashlib.sha256(gz_bytes).hexdigest()
+    catalog_items.append({
+        "id": b["id"],
+        "name": b["name"],
+        "category": b["category"],
+        "region": b["region"],
+        "version": "1.1.0",
+        "size_bytes": len(gz_bytes),
+        "dtc_count": len(b["dtcs"]),
+        "module_count": len(b["modules"]),
+        "sha256": sha256,
+        "url": f"{BASE_URL}/{filename}"
+    })
+
 catalog = {
-"catalog_version": "1.1.0",
-"updated_at": "2026-12-26",
-"total_packs": len(catalog_items),
-"packs": catalog_items
+    "catalog_version": "1.1.0",
+    "updated_at": "2026-12-26",
+    "total_packs": len(catalog_items),
+    "packs": catalog_items
 }
+
 with open("catalog.json", "w", encoding="utf-8") as f:
-json.dump(catalog, f, ensure_ascii=False, indent=2)
+    json.dump(catalog, f, ensure_ascii=False, indent=2)
+
 print(f"OK: Generados {len(catalog_items)} paquetes comprimidos (.json.gz) y catalog.json")
