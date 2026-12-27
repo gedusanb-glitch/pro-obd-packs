@@ -2,7 +2,7 @@
 
 GITHUB_USER = "gedusanb-glitch"
 REPO_NAME = "pro-obd-packs"
-BASE_URL = f"https://githubusercontent.com{GITHUB_USER}/{REPO_NAME}/main/packs"
+BASE_URL = f"https://raw.githubusercontent.com/{GITHUB_USER}/{REPO_NAME}/main/packs"
 
 BRANDS = [
     # --- NORTEAMÉRICA / MÉXICO / EE.UU. / CANADÁ ---
@@ -209,4 +209,5 @@ with open("catalog.json", "w", encoding="utf-8") as f:
     json.dump(catalog, f, ensure_ascii=False, indent=2)
 
 print(f"OK: Generados {len(catalog_items)} paquetes comprimidos (.json.gz) y catalog.json")
+
 

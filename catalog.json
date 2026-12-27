@@ -12,8 +12,8 @@
       "size_bytes": 458,
       "dtc_count": 4,
       "module_count": 5,
-      "sha256": "bb5b56124c268813a397a18319d1f8a23b9db1a2c26c9ffee8a371953fc1970d",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/jeep_fca_v1.json.gz"
+      "sha256": "8ac223c2082e232c0097299a45588dc1ae7e84f271aa12eeb78b054d268d53f1",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/jeep_fca_v1.json.gz"
     },
     {
       "id": "gm_chevrolet",
@@ -24,8 +24,8 @@
       "size_bytes": 405,
       "dtc_count": 3,
       "module_count": 4,
-      "sha256": "0d5f98002ea80bc617d1b63cc509320bfbd9f6a579228e6f430b5e4ce0f80d03",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/gm_chevrolet_v1.json.gz"
+      "sha256": "7b430ab7751a8cd0b38e13cd7d9d67b5402f231e230c4c0a59103167a2478aa6",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/gm_chevrolet_v1.json.gz"
     },
     {
       "id": "ford_lincoln",
@@ -36,8 +36,8 @@
       "size_bytes": 348,
       "dtc_count": 2,
       "module_count": 4,
-      "sha256": "830ed8e93ea4e6fce3959d37b341ecd643ebcc7b6f6d43e7bb849b22fb2bc648",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/ford_lincoln_v1.json.gz"
+      "sha256": "4e434b3e94ec1d900ef82a8d1e41ae984182cd5e1f060b945993a52acfb0a025",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/ford_lincoln_v1.json.gz"
     },
     {
       "id": "tesla",
@@ -48,8 +48,8 @@
       "size_bytes": 390,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "d0a746942e4fc8840a5fa1c390e2fd53d7d91665917383990969235ffa53855b",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/tesla_v1.json.gz"
+      "sha256": "e3be2383a3fa7b28f6be9ed50d2b71c303d4c1dfb6971f55d416da2e9f0feb3e",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/tesla_v1.json.gz"
     },
     {
       "id": "nissan_infiniti",
@@ -60,8 +60,8 @@
       "size_bytes": 358,
       "dtc_count": 3,
       "module_count": 4,
-      "sha256": "c7fb3783c3635a4db2a4a3067501647cbcda1033f5b1a1ae254de27436bfec10",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/nissan_infiniti_v1.json.gz"
+      "sha256": "de02ab569e902ac5d93bfc0d20038cc8b9f80487b7b789717c4ae4329c907487",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/nissan_infiniti_v1.json.gz"
     },
     {
       "id": "toyota_lexus",
@@ -72,8 +72,8 @@
       "size_bytes": 341,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "9454f59da02d79426e936ba5cf36c8ead7a0d9ec6aa71003e9e836428a84ddb0",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/toyota_lexus_v1.json.gz"
+      "sha256": "d34b573a67a17b6ca5e2aefe1dda894bceebdc129eebc843665ebddc2a23fc9f",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/toyota_lexus_v1.json.gz"
     },
     {
       "id": "honda_acura",
@@ -84,8 +84,8 @@
       "size_bytes": 346,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "19e1328ef016a30db7f7b0f454504359fdcd8631a803c922844ae9c3efe19027",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/honda_acura_v1.json.gz"
+      "sha256": "46594f59d1936f1bb2b96dc44351e1ff86510a23bc40616a0396eede39d99234",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/honda_acura_v1.json.gz"
     },
     {
       "id": "mazda",
@@ -96,8 +96,8 @@
       "size_bytes": 333,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "8b7b55c672c4687b22b1a8e180df6fd4a30395fc7f67340eb442e1a78c89d874",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/mazda_v1.json.gz"
+      "sha256": "a38a77255ec0ce2c071eb700a93496195b69d0e6da23a383d21b45b4faaa6867",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/mazda_v1.json.gz"
     },
     {
       "id": "hyundai_kia_genesis",
@@ -108,8 +108,8 @@
       "size_bytes": 350,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "b15f6283269e59b159e83dbb61cd685a57fe290b48f8b9237b6c404a8943a3a8",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/hyundai_kia_genesis_v1.json.gz"
+      "sha256": "8b21eab925cbc05635eb09ca30f6e635a3fef8a3da7d304bcc9092bb754c8d78",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/hyundai_kia_genesis_v1.json.gz"
     },
     {
       "id": "suzuki",
@@ -120,8 +120,8 @@
       "size_bytes": 312,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "5da7d983f74a598c087384d7783a6542ecc2d9d4b497f99bea216b1fcfb5260e",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/suzuki_v1.json.gz"
+      "sha256": "c04f523eb45ddb24828ee66e9862c4e34bd1ac3161d81998470766e770bd2a20",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/suzuki_v1.json.gz"
     },
     {
       "id": "mitsubishi",
@@ -132,8 +132,8 @@
       "size_bytes": 322,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "a8c933e1ed225b9c1ab0c7e327acdb1ce2e47f651559b8b86d14714c35a37cec",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/mitsubishi_v1.json.gz"
+      "sha256": "1b966908922a420990d6c7e5263d47a2ec4105162d1fc5d8e2c526d75fd2d3c1",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/mitsubishi_v1.json.gz"
     },
     {
       "id": "subaru",
@@ -144,8 +144,8 @@
       "size_bytes": 333,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "cb359806668c44737bd84e0cb7b57c1f8025fdde6c0304fd14d2dc41d5a9a330",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/subaru_v1.json.gz"
+      "sha256": "897a79af919be6f639ca1c635e67f81d3d3a3205945ad8f8906c9084e704c8a7",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/subaru_v1.json.gz"
     },
     {
       "id": "vag_group",
@@ -156,8 +156,8 @@
       "size_bytes": 394,
       "dtc_count": 3,
       "module_count": 5,
-      "sha256": "fbc59318ddf8c1c809d2ea5b2076c180a45aeb69606a3e6de4216b6342fe2b13",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/vag_group_v1.json.gz"
+      "sha256": "146963a2f1d7452e6d65f95b95ae572c5a9885efdbade08c4c87a53b427c9316",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/vag_group_v1.json.gz"
     },
     {
       "id": "bmw_mini",
@@ -168,8 +168,8 @@
       "size_bytes": 368,
       "dtc_count": 2,
       "module_count": 4,
-      "sha256": "b59ff2ed4b792a27ea67b534a29e10d77185ed3cc13e5f89fc3d21ad5fd6a764",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/bmw_mini_v1.json.gz"
+      "sha256": "b2e1013cab197546df9ea1113bf1cfe971484a915e8df1a8698858702ec6ada9",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/bmw_mini_v1.json.gz"
     },
     {
       "id": "mercedes_smart",
@@ -180,8 +180,8 @@
       "size_bytes": 340,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "dfe90ff62a6c85d8e01f552088ac2eadffe1e320b30bed7b54a18c128fc704e9",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/mercedes_smart_v1.json.gz"
+      "sha256": "0052b3e687a73fb490247bc1a598e30145ca33cc378af177fe8957640477c482",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/mercedes_smart_v1.json.gz"
     },
     {
       "id": "porsche",
@@ -192,8 +192,8 @@
       "size_bytes": 334,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "e9678ce0ec4442dc849fb0d07b51aad03445f21a30b73c307bf0ce395791f39e",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/porsche_v1.json.gz"
+      "sha256": "5eb347f1b718ce097889345b4e0922c32499c230f52dc5a5592540cc513e89c5",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/porsche_v1.json.gz"
     },
     {
       "id": "renault_dacia",
@@ -204,8 +204,8 @@
       "size_bytes": 329,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "408821240cb5879c696a897b0b93daef37288ca545e366513245a73c8cefe0ae",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/renault_dacia_v1.json.gz"
+      "sha256": "8614df976874b60af807c5e0e35cf8a6b558c09ea6a65c93fc84974fd9edb3af",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/renault_dacia_v1.json.gz"
     },
     {
       "id": "peugeot_citroen_opel",
@@ -216,8 +216,8 @@
       "size_bytes": 387,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "1066b6a43abf121d0cc51dd0e6c07e2808bdd66a7f69952fedf8548d32e9b27f",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/peugeot_citroen_opel_v1.json.gz"
+      "sha256": "e546d8e3bc841ed5c97d9952f3396e907e2317fe11d1f97872f8f84cdca639dd",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/peugeot_citroen_opel_v1.json.gz"
     },
     {
       "id": "fiat_alfa_romeo",
@@ -228,8 +228,8 @@
       "size_bytes": 352,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "c39b1482f468b64bf70be7afefa7ee6b1fddc4dfa4464b8d742710b74e830f1b",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/fiat_alfa_romeo_v1.json.gz"
+      "sha256": "ecf14346b02e0f8ea0fc156683434ae09b99b01c938c88af041e1db84ad971ce",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/fiat_alfa_romeo_v1.json.gz"
     },
     {
       "id": "volvo_polestar",
@@ -240,8 +240,8 @@
       "size_bytes": 357,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "655f3b49729997d44bdd4f5777a72a06f59626299cdcfaae50e616e139af43b2",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/volvo_polestar_v1.json.gz"
+      "sha256": "3fe056e5f6cb97835c64143781821a7dd4de5c1b098ffc00c336e4b0e1f7b941",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/volvo_polestar_v1.json.gz"
     },
     {
       "id": "land_rover_jaguar",
@@ -252,8 +252,8 @@
       "size_bytes": 349,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "57919cbff7b6b9a59f26074e79092433e5fa44769ac6e96d24ac3c9dd7013208",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/land_rover_jaguar_v1.json.gz"
+      "sha256": "1b7df045acce3524b79a4333f49089d06d1da7ce93e5fbf7237e55d531d466ab",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/land_rover_jaguar_v1.json.gz"
     },
     {
       "id": "mg_saic",
@@ -264,8 +264,8 @@
       "size_bytes": 345,
       "dtc_count": 2,
       "module_count": 4,
-      "sha256": "9f2f796ed22e4e9705f2a4ae25b6af9962dd76784cfaf8142c92f39c03e1aae7",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/mg_saic_v1.json.gz"
+      "sha256": "3d7dcd3fe2298fc643a0053a091e6f73801fab43ede5ffbb80824c6cfeb6f3a5",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/mg_saic_v1.json.gz"
     },
     {
       "id": "byd",
@@ -276,8 +276,8 @@
       "size_bytes": 366,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "1d6fe82e0fbd1512fcc9ff2b74a5b63f1d7e4a8bab4bb679717c3c4da6ab1cf7",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/byd_v1.json.gz"
+      "sha256": "7576cb4cefaf814dc83c65ffbce5e102722a674622a97f63686ce56986912447",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/byd_v1.json.gz"
     },
     {
       "id": "chirey_omoda_jaecoo",
@@ -288,8 +288,8 @@
       "size_bytes": 341,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "a073a9b969ff437d9464c36c6ad472aeaa33c3ec8f9a62d9ced777ef62f7b21f",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/chirey_omoda_jaecoo_v1.json.gz"
+      "sha256": "ef31e7bdc1235e736563c9565a45fc21f74340e1f5ffc4a0941334e0c560a1a1",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/chirey_omoda_jaecoo_v1.json.gz"
     },
     {
       "id": "jac_gwm_geely",
@@ -300,8 +300,8 @@
       "size_bytes": 349,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "c89b7f7c5d3424f5fc91cc0ea62d46831bbddd91b6e3ff001d5b8fb0ab732aba",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/jac_gwm_geely_v1.json.gz"
+      "sha256": "23cdc03fd83b37c2d8fb406ea4b9202510db66e9d74b26f5e4a5d7129eca9177",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/jac_gwm_geely_v1.json.gz"
     },
     {
       "id": "bmw_motorrad",
@@ -312,8 +312,8 @@
       "size_bytes": 409,
       "dtc_count": 3,
       "module_count": 5,
-      "sha256": "35cb53e1334c29023e74915605fcd676e9072216f5f9feae0dc0f885fbf642ae",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/bmw_motorrad_v1.json.gz"
+      "sha256": "b777d07e42a7cd2679e5c09902327ec5cb7432f0d25f7a72c7a7d5494931043d",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/bmw_motorrad_v1.json.gz"
     },
     {
       "id": "yamaha_moto",
@@ -324,8 +324,8 @@
       "size_bytes": 354,
       "dtc_count": 2,
       "module_count": 2,
-      "sha256": "6dd61199fef5a6616129ed5c69ce89c032c6a4f380e67ddde67a118e04ff9343",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/yamaha_moto_v1.json.gz"
+      "sha256": "9165f3a04a5c07c29d4a11f4d4b108606d70ca5e5c2a307605fd77c1e0204139",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/yamaha_moto_v1.json.gz"
     },
     {
       "id": "honda_moto",
@@ -336,8 +336,8 @@
       "size_bytes": 353,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "b27cba44c581e24208849c9555ccb2445f4d5ee8961d4f59dc858a07642feb90",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/honda_moto_v1.json.gz"
+      "sha256": "b0cc9ddb3ab48df937a05102a24f4899680e7724e73b6e5fec26c4865a058e91",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/honda_moto_v1.json.gz"
     },
     {
       "id": "kawasaki_moto",
@@ -348,8 +348,8 @@
       "size_bytes": 348,
       "dtc_count": 2,
       "module_count": 2,
-      "sha256": "8a617009d6e1f959b982585f4f9e78197c96b94a8393ffd08cee2110ac41a3a1",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/kawasaki_moto_v1.json.gz"
+      "sha256": "75541d5324ceb84b0e15c32aab4ef9f8f0564138b3f3ec76fc6036b58bf81f2e",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/kawasaki_moto_v1.json.gz"
     },
     {
       "id": "suzuki_moto",
@@ -360,8 +360,8 @@
       "size_bytes": 355,
       "dtc_count": 2,
       "module_count": 2,
-      "sha256": "3d2d07ca148b743c0812099a511ee5514269bae22fcd3060c908dff7679c2af6",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/suzuki_moto_v1.json.gz"
+      "sha256": "d01ed641ed956f2af51b9186202edb57a66c7f6b984823130114e84ac2fb3309",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/suzuki_moto_v1.json.gz"
     },
     {
       "id": "ducati",
@@ -372,8 +372,8 @@
       "size_bytes": 364,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "d4ada19378535fb26aadd25139eeeb230dd34b46827262ed4df15a138aa8c8b5",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/ducati_v1.json.gz"
+      "sha256": "38dda57236c93edf47432f89bf6692dd0c2e66526c51980f153a9d7ce5b55fb9",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/ducati_v1.json.gz"
     },
     {
       "id": "triumph",
@@ -384,8 +384,8 @@
       "size_bytes": 345,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "6d601622d35d34bfc7fcebd65bf40264c5e3849ec161dd6477294dae5910a484",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/triumph_v1.json.gz"
+      "sha256": "f26e48c08d1bf11974108adedead8fc46698e9db73d07275c4ad9c010ab0e3c3",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/triumph_v1.json.gz"
     },
     {
       "id": "ktm_husqvarna",
@@ -396,8 +396,8 @@
       "size_bytes": 332,
       "dtc_count": 2,
       "module_count": 2,
-      "sha256": "173e96647551023d45e2ddbd79fa51fa968dc894d944b992a0a99db592c79fdc",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/ktm_husqvarna_v1.json.gz"
+      "sha256": "09ea724789d8b436adb520a9782b3e19457bea7ab5ff5b0aa7075727ed53c65f",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/ktm_husqvarna_v1.json.gz"
     },
     {
       "id": "harley_indian",
@@ -408,8 +408,8 @@
       "size_bytes": 371,
       "dtc_count": 2,
       "module_count": 3,
-      "sha256": "abfa86b68edaa60270d5ce59e0d28bc798f82a110da33a0118d54d8290940cc8",
-      "url": "https://githubusercontent.comgedusanb-glitch/pro-obd-packs/main/packs/harley_indian_v1.json.gz"
+      "sha256": "2c86d7a021aa8d3d859e88b44b390300c351e7aa04565f359269b2c35221516d",
+      "url": "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs/harley_indian_v1.json.gz"
     }
   ]
 }
