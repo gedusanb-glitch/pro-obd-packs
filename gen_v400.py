@@ -70,7 +70,7 @@ def fetch_nhtsa_models(make_name, is_moto=False):
                 out.append({
                     "model": f"{make_name.title()} {mname}",
                     "years": "1996-2026 (Homologaci?n NHTSA/NA)",
-                    "engines": ["Detecci?n autom?tica por VIN / ECU (OBD2 / UDS)"]
+                    "engines": (["Detección Automática por VIN / ECU (Recomendado)", "Monocilíndrico / Bicilíndrico (300cc - 900cc)", "Boxer / 3-Cilindros / 4-Cilindros (900cc - 1300cc+)"] if is_moto else ["Detección Automática por VIN / ECU (Recomendado)", "Motor Gasolina 4-Cil / Turbo", "Motor Gasolina V6 / V8", "Motor Diésel / Turbo Diésel", "Tren Motriz Híbrido (HEV / PHEV)", "100% Eléctrico (BEV / Alta Tensión)"])
                 })
             return out
     except Exception:
@@ -100,7 +100,7 @@ for b in brands:
         "schema_version": 4,
         "id": bid,
         "name": b["name"],
-        "version": "4.1.0",
+        "version": "4.2.0",
         "category": b["category"],
         "protocols": b["protocols"],
         "requires_sgw": b["sgw"],
@@ -119,7 +119,7 @@ for b in brands:
         "name": b["name"],
         "category": b["category"],
         "region": b["region"],
-        "version": "4.1.0",
+        "version": "4.2.0",
         "size_bytes": len(gz_b),
         "model_count": len(merged_models),
         "dtc_count": len(fdtcs),
@@ -130,7 +130,7 @@ for b in brands:
     print(f"  -> {bid}: {len(merged_models)} modelos totales")
 
 with open("catalog.json", "w", encoding="utf-8") as f:
-    json.dump({"catalog_version": "4.1.0", "updated_at": "2026-12-29", "total_packs": len(items), "packs": items}, f, ensure_ascii=False, indent=2)
+    json.dump({"catalog_version": "4.2.0", "updated_at": "2026-12-29", "total_packs": len(items), "packs": items}, f, ensure_ascii=False, indent=2)
 
 print("OK_V400_COMPLETO:", sum(x["model_count"] for x in items), "modelos totales en 34 marcas")
 
