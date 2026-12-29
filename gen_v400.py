@@ -77,7 +77,7 @@ def fetch_nhtsa_models(make_name, is_moto=False):
         return []
 
 dominio = "raw.githubusercontent" + ".com"
-base_url = f"https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMake/{enc_make}?format=json"
+base_url = "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs"
 items = []
 
 for b in brands:
@@ -133,5 +133,6 @@ with open("catalog.json", "w", encoding="utf-8") as f:
     json.dump({"catalog_version": "4.1.0", "updated_at": "2026-12-29", "total_packs": len(items), "packs": items}, f, ensure_ascii=False, indent=2)
 
 print("OK_V400_COMPLETO:", sum(x["model_count"] for x in items), "modelos totales en 34 marcas")
+
 
 
