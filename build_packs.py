@@ -269,6 +269,26 @@ BRANDS = [
 "pids": [{"pid": "221020", "name": "Temp Cabeza Cilindro ET", "unit": "°C", "formula": "A-40"}],
 "dtcs": {"P0131": "Sensor O2 delantero mezcla pobre", "B2112": "Salida accesorios sobrecarga BCM"}}
 ]
+if "COMMON_PIDS" not in globals():
+    COMMON_PIDS = [
+        {"pid": "010C", "name": "RPM Motor", "unit": "rpm", "formula": "(A*256+B)/4"},
+        {"pid": "010D", "name": "Velocidad Vehículo", "unit": "km/h", "formula": "A"},
+        {"pid": "0105", "name": "Temperatura Refrigerante", "unit": "°C", "formula": "A-40"},
+        {"pid": "0104", "name": "Carga Calculada Motor", "unit": "%", "formula": "A*100/255"},
+        {"pid": "0142", "name": "Voltaje Módulo Control", "unit": "V", "formula": "(A*256+B)/1000"}
+    ]
+if "COMMON_OBD_DTCS" not in globals():
+    COMMON_OBD_DTCS = {
+        "P0300": "Fallo encendido aleatorio múltiples cilindros",
+        "P0171": "Sistema demasiado pobre Banco 1",
+        "P0172": "Sistema demasiado rico Banco 1",
+        "P0420": "Eficiencia sistema catalizador bajo umbral B1",
+        "P0118": "Señal alta circuito temperatura refrigerante ECT",
+        "P0122": "Señal baja circuito posición mariposa TPS",
+        "P0500": "Falla circuito sensor velocidad vehículo VSS",
+        "U0100": "Pérdida comunicación con ECM/PCM"
+    }
+
 catalog_items = []
 for b in BRANDS:
     full_dtcs = dict(COMMON_OBD_DTCS)
@@ -319,3 +339,4 @@ with open("catalog.json", "w", encoding="utf-8") as f:
     json.dump(catalog, f, ensure_ascii=False, indent=2)
 
 print(f"OK v2.0.0: Generados {len(catalog_items)} paquetes enriquecidos con modelos, años, motores y ~30 DTCs c/u")
+
