@@ -271,47 +271,51 @@ BRANDS = [
 ]
 catalog_items = []
 for b in BRANDS:
-full_dtcs = dict(COMMON_OBD_DTCS)
-full_dtcs.update(b["dtcs"])
-pack_data = {
-"schema_version": 2,
-"id": b["id"],
-"name": b["name"],
-"version": "2.0.0",
-"category": b["category"],
-"models": b["models"],
-"protocols": b["protocols"],
-"requires_sgw": b["sgw"],
-"modules": b["modules"],
-"extended_pids": b["pids"],
-"manufacturer_dtcs": full_dtcs
-}
-raw_bytes = json.dumps(pack_data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
-gz_bytes = gzip.compress(raw_bytes, compresslevel=9)
-filename = f"{b['id']}_v1.json.gz"
-filepath = os.path.join("packs", filename)
-with open(filepath, "wb") as f:
-f.write(gz_bytes)
-sha256 = hashlib.sha256(gz_bytes).hexdigest()
-catalog_items.append({
-"id": b["id"],
-"name": b["name"],
-"category": b["category"],
-"region": b["region"],
-"version": "2.0.0",
-"size_bytes": len(gz_bytes),
-"model_count": len(b["models"]),
-"dtc_count": len(full_dtcs),
-"module_count": len(b["modules"]),
-"sha256": sha256,
-"url": f"{BASE_URL}/{filename}"
-})
+    full_dtcs = dict(COMMON_OBD_DTCS)
+    full_dtcs.update(b["dtcs"])
+    full_pids = list(COMMON_PIDS) + list(b["pids"])
+    pack_data = {
+        "schema_version": 2,
+        "id": b["id"],
+        "name": b["name"],
+        "version": "2.0.0",
+        "category": b["category"],
+        "protocols": b["protocols"],
+        "requires_sgw": b["sgw"],
+        "models": b["models"],
+        "modules": b["modules"],
+        "extended_pids": full_pids,
+        "manufacturer_dtcs": full_dtcs
+    }
+    raw_bytes = json.dumps(pack_data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    gz_bytes = gzip.compress(raw_bytes, compresslevel=9)
+    filename = f"{b['id']}_v2.json.gz"
+    filepath = os.path.join("packs", filename)
+    with open(filepath, "wb") as f:
+        f.write(gz_bytes)
+    sha256 = hashlib.sha256(gz_bytes).hexdigest()
+    catalog_items.append({
+        "id": b["id"],
+        "name": b["name"],
+        "category": b["category"],
+        "region": b["region"],
+        "version": "2.0.0",
+        "size_bytes": len(gz_bytes),
+        "model_count": len(b["models"]),
+        "dtc_count": len(full_dtcs),
+        "module_count": len(b["modules"]),
+        "sha256": sha256,
+        "url": f"{BASE_URL}/{filename}"
+    })
+
 catalog = {
-"catalog_version": "2.0.0",
-"updated_at": "2026-12-28",
-"total_packs": len(catalog_items),
-"packs": catalog_items
+    "catalog_version": "2.0.0",
+    "updated_at": "2026-12-28",
+    "total_packs": len(catalog_items),
+    "packs": catalog_items
 }
+
 with open("catalog.json", "w", encoding="utf-8") as f:
-json.dump(catalog, f, ensure_ascii=False, indent=2)
+    json.dump(catalog, f, ensure_ascii=False, indent=2)
+
 print(f"OK v2.0.0: Generados {len(catalog_items)} paquetes enriquecidos con modelos, años, motores y ~30 DTCs c/u")
