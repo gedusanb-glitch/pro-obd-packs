@@ -54,7 +54,7 @@ NHTSA_MAKES = {
 def fetch_nhtsa_models(make_name, is_moto=False):
     vtype = "motorcycle" if is_moto else "car"
     enc_make = urllib.parse.quote(make_name)
-    url = f"https://dot.gov{enc_make}/vehicletype/{vtype}?format=json"
+    url = f"https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMake/{enc_make}?format=json"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "ProObdScanner/4.0"})
         with urllib.request.urlopen(req, timeout=12) as resp:
@@ -77,7 +77,7 @@ def fetch_nhtsa_models(make_name, is_moto=False):
         return []
 
 dominio = "raw.githubusercontent" + ".com"
-base_url = f"https://{dominio}/gedusanb-glitch/pro-obd-packs/main/packs"
+base_url = f"https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMake/{enc_make}?format=json"
 items = []
 
 for b in brands:
@@ -100,7 +100,7 @@ for b in brands:
         "schema_version": 4,
         "id": bid,
         "name": b["name"],
-        "version": "4.0.0",
+        "version": "4.1.0",
         "category": b["category"],
         "protocols": b["protocols"],
         "requires_sgw": b["sgw"],
@@ -119,7 +119,7 @@ for b in brands:
         "name": b["name"],
         "category": b["category"],
         "region": b["region"],
-        "version": "4.0.0",
+        "version": "4.1.0",
         "size_bytes": len(gz_b),
         "model_count": len(merged_models),
         "dtc_count": len(fdtcs),
@@ -130,6 +130,7 @@ for b in brands:
     print(f"  -> {bid}: {len(merged_models)} modelos totales")
 
 with open("catalog.json", "w", encoding="utf-8") as f:
-    json.dump({"catalog_version": "4.0.0", "updated_at": "2026-12-29", "total_packs": len(items), "packs": items}, f, ensure_ascii=False, indent=2)
+    json.dump({"catalog_version": "4.1.0", "updated_at": "2026-12-29", "total_packs": len(items), "packs": items}, f, ensure_ascii=False, indent=2)
 
 print("OK_V400_COMPLETO:", sum(x["model_count"] for x in items), "modelos totales en 34 marcas")
+
