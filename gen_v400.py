@@ -134,3 +134,4 @@ with open("catalog.json", "w", encoding="utf-8") as f:
 
 print("OK_V400_COMPLETO:", sum(x["model_count"] for x in items), "modelos totales en 34 marcas")
 
+
