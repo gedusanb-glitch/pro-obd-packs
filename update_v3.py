@@ -54,4 +54,4 @@ catalog = {
 with open("catalog.json", "w", encoding="utf-8") as f:
     json.dump(catalog, f, ensure_ascii=False, indent=2)
 
-print(f"OK v3.1.0: Generados los {len(catalog_items)} paquetes completos con modelos, anos y versiones")
+print(f"OK v3.1.0: Generados los {len(catalog_items)} paquetes completos")
