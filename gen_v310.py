@@ -38,7 +38,7 @@ EXTRA = {
     ]
 }
 
-base_url = "https://raw." + "https://githubusercontent.com"
+base_url = "https://raw.githubusercontent.com/gedusanb-glitch/pro-obd-packs/main/packs"
 items = []
 
 for b in brands:
@@ -82,3 +82,4 @@ with open("catalog.json", "w", encoding="utf-8") as f:
     json.dump({"catalog_version": "3.1.0", "updated_at": "2026-12-28", "total_packs": len(items), "packs": items}, f, ensure_ascii=False, indent=2)
 
 print("OK_V310:", len(items))
+
